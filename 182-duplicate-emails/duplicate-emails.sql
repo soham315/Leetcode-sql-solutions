@@ -1,5 +1,4 @@
 # Write your MySQL query statement below
-select email
-from Person
+select email from person
 group by email
-having count(email)>1;
+having count(*)>1
